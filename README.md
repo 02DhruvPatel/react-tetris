@@ -2,7 +2,7 @@
 
 A playable Tetris game built with React and Vite.
 
-**Play it:** https://02dhruvpatel.github.io/Tetris-React/
+**Play it:** https://02dhruvpatel.github.io/react-tetris/
 
 ## Features
 - All 7 pieces with a shuffled 7-bag
